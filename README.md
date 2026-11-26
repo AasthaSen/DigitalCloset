@@ -1,4 +1,6 @@
-# Closet Intelligence
+# DigitalCloset
+
+## Closet Intelligence
 
 Your wardrobe. Understood.
 
